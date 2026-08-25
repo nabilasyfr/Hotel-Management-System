@@ -92,7 +92,8 @@ Run Main.java
 ---
 
 ## 📸 System Preview
-*(Add screenshots here if available)*
+<img width="724" height="405" alt="image" src="https://github.com/user-attachments/assets/2e1c9d1e-5c7b-469d-b8cd-e59910ba97c0" />
+<img width="734" height="410" alt="image" src="https://github.com/user-attachments/assets/58a50068-c884-451f-89d1-4d0ab2a9f54d" />
 
 - Login Page
 - Dashboard
@@ -112,4 +113,4 @@ This system was developed to:
 ---
 
 ## 👨‍💻 Developer
-Developed by **[Your Name]**
+Developed by **[Nabila & Team]**
